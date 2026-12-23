@@ -8,15 +8,20 @@
     <link rel="canonical" href="https://tsuji-takuma.github.io/" />
     <link rel="preload" href="fonts/ibmplexsansjp/IBMPlexSansJP-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="fonts/fonts.css" />
-    <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js?v=3a25de2e25ca" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=20e5e9342d19" />
+    <script src="js/app.js?v=4bfd3fe841c1" defer></script>
     <script src="js/motion.js" defer></script>
   </head>
   <body id="top">
     <a class="skip-link" href="#publications" data-i18n="skip">論文・発表へ移動</a>
     <main class="page">
-      <div class="site-tools" hidden>
-        <div class="language-switch" role="group" aria-label="表示言語" data-i18n-aria-label="languageLabel">
+      <div class="page-header">
+        <nav class="page-nav" aria-label="ページ内目次" data-i18n-aria-label="navLabel">
+          <a href="#publications" data-i18n="navPublications">論文・発表</a>
+          <a href="#background" data-i18n="background">経歴</a>
+          <a href="#personal" data-i18n="navPersonal">資格・趣味</a>
+        </nav>
+        <div class="site-tools language-switch" role="group" aria-label="表示言語" data-i18n-aria-label="languageLabel" hidden>
           <button type="button" lang="ja" data-language="ja" aria-label="日本語" aria-pressed="true">JP</button>
           <span aria-hidden="true">/</span>
           <button type="button" lang="en" data-language="en" aria-label="English" aria-pressed="false">EN</button>
@@ -34,7 +39,13 @@
         <div class="profile-body">
           <p id="research" class="research-intro"><span data-i18n="introResearch">金融分野の自然言語処理を研究しています。</span><br /><span data-i18n="introCollaboration">現在は、株式会社Preferred Networksとの共同研究に取り組んでいます。</span></p>
           <div class="contact" aria-label="連絡先と外部プロフィール" data-i18n-aria-label="contactLabel">
-            <p class="email"><span class="contact-label">Email</span><span>tsuji.takuma.6 [at] gmail.com</span></p>
+            <p class="email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" role="img" aria-label="Email">
+                <rect x="2" y="4.5" width="20" height="15" rx="2" />
+                <path d="m3 6 9 7 9-7" />
+              </svg>
+              <span>tsuji.takuma.6 [at] gmail.com</span>
+            </p>
             <ul class="social-links" role="list" aria-label="外部プロフィール" data-i18n-aria-label="socialLabel">
               <li><a href="https://github.com/tsuji-takuma">GitHub</a></li>
               <li><a href="https://x.com/Tsuji_ma_">X</a></li>
@@ -42,11 +53,6 @@
           </div>
         </div>
       </header>
-      <nav class="page-nav" aria-label="ページ内目次" data-i18n-aria-label="navLabel">
-        <a href="#publications" data-i18n="publications">論文・発表</a>
-        <a href="#background" data-i18n="background">経歴</a>
-        <a href="#personal" data-i18n="personal">資格・趣味</a>
-      </nav>
       <section class="section publications" id="publications" aria-labelledby="publications-title">
         <h2 id="publications-title" data-i18n="publications">論文・発表</h2>
         <div class="publication-group" id="international-conference">
@@ -145,7 +151,7 @@
           <div id="qualifications">
             <dt data-i18n="qualifications">資格</dt>
             <dd>
-              <p data-i18n="fe">基本情報技術者試験</p>
+              <p data-i18n="fe">基本情報技術者試験 合格</p>
               <p data-i18n="toeic">TOEIC L&amp;R Test: 825（2024年11月）</p>
             </dd>
           </div>
